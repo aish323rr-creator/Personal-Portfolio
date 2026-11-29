@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 600px;
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            height: 80%;
+            width: 80%;
+            display: flex;
+            /* border: 1px solid black; */
+             box-shadow: 10px 10px 10px;
+             border-radius: 20px;
+        }
+        .left,.center,.right{
+            height: 100%;
+            /* border: 1px solid black; */
+        }
+        .left{
+            width: 3%;
+            background-color: navy;
+            border-radius: 20px;
+        }
+        .center{
+            width: 62%;
+            background-color: whitesmoke;
+        }
+        .center>h1{
+            font-size: 115px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: navy;
+            margin-left: 15px;
+        }
+        .right{
+            width: 35%;
+            border-radius: 20px;
+        }
+        .top{
+            height: 30%;
+            /* border: 1px solid black; */
+        }
+        .bottom{
+            height: 70%;
+            /* border: 1px solid whitesmoke; */
+            border-bottom-left-radius: 20px;
+        }
+        .top-in{
+            height: 90%;
+            background-color: navy;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        .circle{
+            position: absolute;
+            height: 130px;
+            width: 130px;
+            border: 5px solid navy;
+            border-radius: 50%;
+            top: 80px;
+            right: 265px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            border-radius: 50%;
+            border: 5px solid white;
+        }
+        .bottom>h1{
+            text-align: center;
+        }
+        .button{
+            height: 20%;
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .button1{
+            color: white;
+            height: 50%;
+            width: 40%;
+            background-color: navy;
+            border-radius: 20px;
+            text-align: center;
+            line-height: 30px;
+        }
+        .icon{
+            height: 22%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .fa-facebook{
+            color: blue;
+        }
+        .fa-instagram{
+            background: linear-gradient(purple,red,orange);
+            color: transparent;
+            background-clip: text;
+        }
+        .fa-linkedin{
+            color: rgb(19, 77, 235);
+        }
+        .fa-github{
+            color: violet;
+        }
+        .fa-behance{
+            color: green;
+        }
+        .fa-heart{
+            color: red;
+        }
+        .fa-comment{
+            color: rgb(5, 5, 94);
+        }
+        .fa-share{
+            color: rgb(128, 212, 160);
+        }
+        .container{
+            height: 100vh;
+            min-height: 600px;
+        }
+        .top-in{
+            position: relative;
+        }
+        .circle{
+            top: auto;
+            right: auto;
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 12%);
+            height: clamp(120px, 6.5vw, 420px);
+            width: clamp(120px, 6.5vw, 420px);
+        }
+        .center>h1{
+            font-size: max(115px, min(19.2vh, 6vw));
+        }
+        .bottom{
+            display: flex;
+            flex-direction: column;
+            padding-top: clamp(11px, 0.8vw, 27px);
+        }
+        .bottom>h1{
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(16px, min(1.7vw, 3.2vh), 44px);
+        }
+        .icon{
+            font-size: clamp(14px, 1.1vw, 28px);
+        }
+        .icon i{
+            font-size: clamp(22px, 1.7vw, 56px);
+        }
+        .bottom>h1:first-child{
+            font-size: clamp(20px, min(2.1vw, 4vh), 54px);
+        }
+        .icon a{
+            text-decoration: none;
+            transition: transform 0.25s ease;
+        }
+        .icon a:hover{
+            transform: translateY(-6px);
+        }
+        .button1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(14px, 1.1vw, 28px);
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.25s ease, transform 0.25s ease;
+        }
+        .button1:hover{
+            background-color: rgb(70, 90, 190);
+            transform: translateY(-3px);
+        }
+        @media (max-width: 1200px){
+            .box{
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <div class="left"></div>
+            <div class="center"> <h1>Profile Card UI UX Design</h1>
+            </div>
+            <div class="right">
+                <div class="top">
+                    <div class="top-in">
+                        <div class="circle">
+                            <img src="e4c0fffe-ae85-4c36-aff8-29416419de19_AA8DE5E6-F631-46F1-A46B-D1BEA1FADCC2.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom">
+                  <h1>Website Developer</h1>
+                  <h1>Dezyne École College</h1>
+                  <h1>BCA 1st Year</h1>
+                  <div class="icon">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="facebook"><i class="fa fa-brands fa-facebook fa-2x"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="instagram"><i class="fa fa-brands fa-instagram fa-2x"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="linkedin"><i class="fa fa-brands fa-linkedin fa-2x"></i></a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="github"><i class="fa fa-brands fa-github fa-2x"></i></a>
+                    <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" aria-label="behance"><i class="fa fa-brands fa-behance fa-2x"></i></a>
+                  </div>
+                  <div class="button">
+                    <a class="button1" href="#">Subscribe</a>
+                    <a class="button1" href="#">Message</a>
+                  </div>
+                  <div class="icon">
+                    <i class="fa fa-solid fa-heart fa-2x"></i>60.4K
+                    <i class="fa fa-solid fa-comment fa-2x"></i>20K
+                    <i class="fa fa-solid fa-share fa-2x"></i>12.2K
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
