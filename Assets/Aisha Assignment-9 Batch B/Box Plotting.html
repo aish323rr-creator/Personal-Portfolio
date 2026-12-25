@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .con{
+            height:500px;
+            width:800px;
+            background-color:teal;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .box{
+            height:80%;
+            width:80%;
+            background-color: skyblue;
+            position: relative;
+        }
+        .box1{
+            margin:40px auto 20px;
+            padding:60px 50px 20px 50px; 
+            height:80%;
+            width:80%;
+            border:20px solid navy;
+            background-color: blue;
+        
+        }
+        .box2{
+            height:80%;
+            width:80%;
+            background-color:orange;
+            text-align: center;
+            line-height: 160px;
+            margin: 0 auto;
+            
+        }
+        .Margin{
+            position:absolute;
+            top: 11px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .box1>.Border{
+            position: absolute;
+            top: 41px;
+            left: 50%;
+            transform: translateX(-50%);
+            color:white;
+        }
+        .padding{
+            position: absolute;
+            top: 81px;
+            left: 50%;
+            transform: translateX(-50%);
+            color:white;
+        }
+        
+    </style>
+</head>
+<body>
+<h1 align="center">Box Plotting</h1>
+<div class="con">
+<div class="box">
+    <p class = "Margin" align="center">Margin</p>
+<div class="box1">
+    <p class="Border" align="center">Border</p>
+    <p class="padding" align="center">Padding</p>
+    <div class="box2" align="center">content</div>
+    </div>
+ </div>
+</div>
+</div>
+
+
+</html>
