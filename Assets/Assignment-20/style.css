@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    height: 70%;
+    width: 80%;
+    /* border: 1px solid white; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5%;   
+}
+.card{
+    height: 100%;
+    width: 35%;
+    /* border: 1px solid white; */
+    overflow: hidden;
+}
+img{
+    height: 100%;
+    width: 100%;
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+.card:hover img{
+    filter: grayscale(0%);
+    transform: scale(1.1);
+    
+}
+.card:hover .description{
+    transform: translateY(-30px);
+}
+.card:hover .heading{
+    background-color: #dcbcbc98;
+}
+.top{
+    height: 85%;
+    /* border: 1px solid white; */
+}
+
+.bottom{
+    height: 15%;
+    padding: 0 15px;
+    /* border: 1px solid white; */
+}
+.heading{
+    width: fit-content;
+    background-color: #ecccccbc;
+    transition: 0.4s;
+    color: #111111;
+    border-radius: 18px;
+    padding: 3px 12px;
+}
+
+.description p{
+    color: #CFCFCF;
+}
+.description{
+    transition: 0.4s;
+    line-height: 1.7;    
+    position: relative;
+    bottom: 17%;
+    left: 5%;
+    z-index: 10;
+}
+.c2:hover .heading{
+    background-color: #dcbcbc98;
+}
+.card::after{
+    content: "";
+    position: absolute;
+    inset: 40% 0 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.588));
+    pointer-events: none;
+}
+.description h1{
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+.description p{
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+}
+.heading{
+
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
